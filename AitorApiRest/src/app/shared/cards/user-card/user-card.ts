@@ -1,0 +1,13 @@
+import { Component, Input } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { User } from '../../../models/user-model';
+
+@Component({
+  selector: 'app-user-card',
+  standalone: true,
+  imports: [CommonModule],
+  templateUrl: './user-card.html',
+})
+export class UserCardComponent {
+  @Input() user!: User;
+}
